@@ -1,0 +1,6 @@
+chromadb
+python-dotenv
+google-generativeai
+google-genai
+wikipedia
+langchain-text-splitters
